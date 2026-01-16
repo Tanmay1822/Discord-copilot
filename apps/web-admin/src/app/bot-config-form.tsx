@@ -83,7 +83,11 @@ export function BotConfigForm({ config }: { config: BotConfig }) {
 
                 </CardContent>
                 <CardFooter>
-                    <Button type="submit" disabled={loading}>
+                    <Button
+                        type="submit"
+                        disabled={loading}
+                        className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold shadow-lg hover:shadow-xl transition-all duration-200 cursor-pointer transform hover:-translate-y-0.5"
+                    >
                         {loading ? 'Saving...' : 'Save Configuration'}
                     </Button>
                 </CardFooter>

@@ -23,10 +23,14 @@ export default async function Home() {
     }
 
     return (
-        <div className="container mx-auto">
-            <div className="mb-8 text-center">
-                <h1 className="text-4xl font-bold tracking-tight">Discord Copilot Admin</h1>
-                <p className="text-muted-foreground mt-2">Update your bot's personality and permissions.</p>
+        <div className="container mx-auto px-4 py-12 md:py-24">
+            <div className="mb-12 text-center space-y-4">
+                <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-purple-500 to-indigo-600 pb-2">
+                    Discord Copilot Admin
+                </h1>
+                <p className="text-lg md:text-xl text-muted-foreground/80 max-w-2xl mx-auto leading-relaxed">
+                    Fine-tune your AI companion's personality, permissions, and behavior settings in real-time.
+                </p>
             </div>
 
             <BotConfigForm config={data} />
