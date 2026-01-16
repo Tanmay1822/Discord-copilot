@@ -11,6 +11,15 @@ const supabase = createClient(supabaseUrl, supabaseKey);
 // 2. Initialize Gemini Client
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+const http = require('http');
+const server = http.createServer((req, res) => {
+    res.writeHead(200, { 'Content-Type': 'text/plain' });
+    res.end('Bot is alive!');
+});
+server.listen(process.env.PORT || 3000, () => {
+    console.log('Keep-Alive Server running on port 3000');
+});
+
 // 3. Initialize Discord Client
 const client = new Client({
     intents: [
